@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="11" fill="#D49A3A" fill-opacity="0.28"/>
+  <rect x="4" y="4" width="56" height="56" rx="9" fill="#FAF4E8" stroke="#D49A3A" stroke-width="3"/>
+  <rect x="8" y="8" width="48" height="48" rx="6" fill="#F4EAD8" stroke="#4A3326" stroke-width="1.5"/>
+  <!-- Crisp corner brackets -->
+  <path d="M10 18 V11 A1 1 0 0 1 11 10 H18" stroke="#A67321" stroke-width="2" stroke-linecap="round"/>
+  <path d="M46 10 H53 A1 1 0 0 1 54 11 V18" stroke="#A67321" stroke-width="2" stroke-linecap="round"/>
+  <path d="M10 46 V53 A1 1 0 0 0 11 54 H18" stroke="#A67321" stroke-width="2" stroke-linecap="round"/>
+  <path d="M46 54 H53 A1 1 0 0 0 54 53 V46" stroke="#A67321" stroke-width="2" stroke-linecap="round"/>
+</svg>

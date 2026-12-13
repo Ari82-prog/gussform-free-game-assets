@@ -1,0 +1,34 @@
+GUSSFORM ROYALTY-FREE COMMERCIAL GAME ASSET LICENSE
+Copyright (c) 2026 Gussform. All rights reserved.
+
+1. GRANT OF LICENSE
+Gussform grants you a worldwide, perpetual, non-exclusive, royalty-free license
+to use, modify, adapt, and integrate the assets included in this package
+(including PNGs, SVGs, sprite sheets, JSON metadata, and shader source code)
+in unlimited personal and commercial projects, including but not limited to
+video games, interactive applications, prototypes, game jam entries, and
+promotional media for those projects.
+
+2. NO ATTRIBUTION REQUIRED
+Attribution is not required, though crediting "Gussform" is always appreciated.
+
+3. PERMITTED USES
+- Use in free or commercial games on any platform (PC, console, mobile, web).
+- Modify colors, dimensions, 9-slice margins, SVG geometry, and shader code.
+- Include compiled/bundled assets inside your distributed game builds.
+
+4. RESTRICTIONS
+You may NOT:
+- Resell, redistribute, sublicense, or repackage the raw or modified asset files
+  as a standalone asset pack, template kit, shader pack, or stock resource
+  (paid or free).
+- Claim authorship of the original unmodified asset pack.
+- Upload the raw asset files to public asset repositories or marketplaces for
+  redistribution.
+
+5. WARRANTY DISCLAIMER
+These assets are provided "as is", without warranty of any kind, express or
+implied. In no event shall Gussform be liable for any claim, damages, or other
+liability arising from the use of these assets.
+
+Contact & Updates: Gussform

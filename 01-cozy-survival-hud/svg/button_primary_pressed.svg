@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" fill="none">
+  <!-- Grounded timber drop-lip -->
+  <rect x="3" y="6" width="154" height="42" rx="10" fill="#352319" fill-opacity="0.28"/>
+  <!-- Outer frame & fill -->
+  <rect x="3" y="4" width="154" height="42" rx="10" fill="#B04E32" stroke="#4A3326" stroke-width="2"/>
+  <!-- Bottom bevel lip -->
+  <path d="M11 41 H149 A7 7 0 0 0 155 35 V38 A7 7 0 0 1 148 45 H12 A7 7 0 0 1 5 38 V35 A7 7 0 0 0 11 41 Z" fill="#7D311D" fill-opacity="0.72"/>
+  <!-- Crisp top highlight -->
+  <path d="M13 7.5 H147" stroke="#973F27" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+  <!-- Subtle inner stitch border -->
+  <rect x="8" y="9" width="144" height="30" rx="6" stroke="#973F27" stroke-width="1" stroke-opacity="0.32"/>
+  <!-- Corner accent rivets -->
+  <circle cx="14" cy="25" r="2" fill="#F5D7C6" fill-opacity="0.65"/>
+  <circle cx="146" cy="25" r="2" fill="#F5D7C6" fill-opacity="0.65"/>
+</svg>

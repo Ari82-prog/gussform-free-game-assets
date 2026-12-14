@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <!-- Grounded obsidian shadow -->
+  <path d="M14 6 H114 L124 16 V114 L114 124 H14 L4 114 V16 Z" fill="#0B0A0D" fill-opacity="0.55"/>
+  <!-- Outer forged iron frame -->
+  <path d="M14 4 H114 L124 14 V112 L114 122 H14 L4 112 V14 Z" fill="#27242B" stroke="#141216" stroke-width="2.5"/>
+  <!-- Inner beveled steel trim -->
+  <path d="M15 8 H113 L120 15 V111 L113 118 H15 L8 111 V15 Z" fill="#1D1A21" stroke="#4A4452" stroke-width="1.5"/>
+  <!-- Recessed dark slate interior -->
+  <path d="M19 14 H109 L114 19 V107 L109 112 H19 L14 107 V19 Z" fill="#141216" stroke="#6E532B" stroke-width="1.5"/>
+  <!-- Top steel specular edge -->
+  <path d="M18 6.5 H110" stroke="#6E6878" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Four forged bronze corner clasps -->
+  <path d="M6 18 V12 L12 6 H18 V10 H13.5 L10 13.5 V18 Z" fill="#A8834B" stroke="#141216" stroke-width="1"/>
+  <path d="M122 18 V12 L116 6 H110 V10 H114.5 L118 13.5 V18 Z" fill="#A8834B" stroke="#141216" stroke-width="1"/>
+  <path d="M6 108 V114 L12 120 H18 V116 H13.5 L10 112.5 V108 Z" fill="#A8834B" stroke="#141216" stroke-width="1"/>
+  <path d="M122 108 V114 L116 120 H110 V116 H114.5 L118 112.5 V108 Z" fill="#A8834B" stroke="#141216" stroke-width="1"/>
+  <!-- Corner rivets -->
+  <circle cx="13" cy="13" r="1.8" fill="#D4AE6A"/>
+  <circle cx="115" cy="13" r="1.8" fill="#D4AE6A"/>
+  <circle cx="13" cy="113" r="1.8" fill="#D4AE6A"/>
+  <circle cx="115" cy="113" r="1.8" fill="#D4AE6A"/>
+</svg>

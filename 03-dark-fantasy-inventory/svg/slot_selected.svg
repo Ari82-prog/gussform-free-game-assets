@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- Outer forged socket -->
+  <path d="M9 3 H55 L61 9 V55 L55 61 H9 L3 55 V9 Z" fill="#27242B" stroke="#141216" stroke-width="2"/>
+  <!-- Rarity border rim -->
+  <path d="M10 5 H54 L59 10 V54 L54 59 H10 L5 54 V10 Z" fill="#141216" stroke="#F0D399" stroke-width="2"/>
+  <!-- Recessed dark cavity -->
+  <path d="M12 9 H52 L55 12 V52 L52 55 H12 L9 52 V12 Z" fill="#0B0A0D" stroke="#D4AE6A" stroke-width="1" stroke-opacity="0.35"/>
+  <!-- Subtle top inner shadow -->
+  <path d="M12 11 H52" stroke="#36313C" stroke-width="1" stroke-opacity="0.35"/>
+  <path d="M4 13 V7 L7 4 H13 V7 H8.5 L7 8.5 V13 Z" fill="#D4AE6A"/>
+  <path d="M60 13 V7 L57 4 H51 V7 H55.5 L57 8.5 V13 Z" fill="#D4AE6A"/>
+  <path d="M4 51 V57 L7 60 H13 V57 H8.5 L7 55.5 V51 Z" fill="#D4AE6A"/>
+  <path d="M60 51 V57 L57 60 H51 V57 H55.5 L57 55.5 V51 Z" fill="#D4AE6A"/>
+  <path d="M32 1 L36 5 L32 9 L28 5 Z" fill="#F0D399" stroke="#141216" stroke-width="0.8"/>
+  <path d="M32 55 L36 59 L32 63 L28 59 Z" fill="#F0D399" stroke="#141216" stroke-width="0.8"/>
+  <path d="M1 32 L5 28 L9 32 L5 36 Z" fill="#F0D399" stroke="#141216" stroke-width="0.8"/>
+  <path d="M55 32 L59 28 L63 32 L59 36 Z" fill="#F0D399" stroke="#141216" stroke-width="0.8"/>
+
+</svg>

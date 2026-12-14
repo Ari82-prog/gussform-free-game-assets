@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="96" viewBox="0 0 128 96" fill="none">
+  <path d="M10 5 H118 L125 12 V86 L118 93 H10 L3 86 V12 Z" fill="#0B0A0D" fill-opacity="0.65"/>
+  <path d="M10 3 H118 L125 10 V84 L118 91 H10 L3 84 V10 Z" fill="#141216" stroke="#A8834B" stroke-width="2"/>
+  <path d="M11 7 H117 L121 11 V83 L117 87 H11 L7 83 V11 Z" fill="#1D1A21" stroke="#4A4452" stroke-width="1"/>
+  <!-- Top & bottom filigree pins -->
+  <path d="M56 3 L64 0.5 L72 3 L64 5.5 Z" fill="#D4AE6A" stroke="#141216" stroke-width="0.8"/>
+  <path d="M56 91 L64 88.5 L72 91 L64 93.5 Z" fill="#A8834B" stroke="#141216" stroke-width="0.8"/>
+  <circle cx="11" cy="11" r="1.4" fill="#A8834B"/>
+  <circle cx="117" cy="11" r="1.4" fill="#A8834B"/>
+  <circle cx="11" cy="83" r="1.4" fill="#A8834B"/>
+  <circle cx="117" cy="83" r="1.4" fill="#A8834B"/>
+</svg>

@@ -15,6 +15,7 @@ directly in Godot 4, Unity URP, Unreal Engine 5, or WebGL.
 ## Included Packs
 - `01-cozy-survival-hud`
 - `02-ps1-dither-crt-shaders`
+- `03-dark-fantasy-inventory`
 
 ## Links
 - **Get the Full Mega-Vault:** https://gussform.itch.io/ui-shader-mega-vault

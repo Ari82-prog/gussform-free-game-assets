@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" fill="none">
+  <!-- Shadow base -->
+  <path d="M10 6 H150 L157 13 V41 L150 48 H10 L3 41 V13 Z" fill="#0B0A0D" fill-opacity="0.55"/>
+  <!-- Button plate -->
+  <path d="M10 4 H150 L157 11 V39 L150 46 H10 L3 39 V11 Z" fill="#7E2021" stroke="#141216" stroke-width="2"/>
+  <!-- Metallic inner border -->
+  <path d="M11 7 H149 L154 12 V38 L149 43 H11 L6 38 V12 Z" stroke="#A8834B" stroke-width="1.5"/>
+  <!-- Bottom bevel lip -->
+  <path d="M11 41 H149 L153 37 V41 L149 45 H11 L7 41 V37 Z" fill="#4E1112" fill-opacity="0.75"/>
+  <!-- Top highlight -->
+  <path d="M14 8.5 H146" stroke="#68191B" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Left & right bronze diamond clasps -->
+  <path d="M12 25 L16 21 L20 25 L16 29 Z" fill="#A8834B" fill-opacity="0.95" stroke="#141216" stroke-width="0.9"/>
+  <path d="M140 25 L144 21 L148 25 L144 29 Z" fill="#A8834B" fill-opacity="0.95" stroke="#141216" stroke-width="0.9"/>
+</svg>

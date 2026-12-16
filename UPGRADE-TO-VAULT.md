@@ -1,4 +1,9 @@
-# Upgrade to the Gussform Mega-Vault
+# Upgrade to the Gussform Living Mega-Vault
+
+> **Unlock All 3 Complete Packs + Every Future Release ($12 Early Access):**
+> **https://gussform.itch.io/ui-shader-mega-vault**
+>
+> Buy once and receive every new UI kit and 4-engine shader pack free via automatic itch.io delta updates. Price rises by +$3 every 2 new packs.
 
 Thank you for trying the **Gussform Free Starter Pack**!
 
@@ -17,6 +22,6 @@ directly in Godot 4, Unity URP, Unreal Engine 5, or WebGL.
 - `02-ps1-dither-crt-shaders`
 - `03-dark-fantasy-inventory`
 
-## Links
-- **Get the Full Mega-Vault:** https://gussform.itch.io/ui-shader-mega-vault
+## Direct Links
+- **Get the Full Mega-Vault ($12 Early Access):** https://gussform.itch.io/ui-shader-mega-vault
 - **Interactive Live Browser Demo:** https://gussform-game-assets.pages.dev

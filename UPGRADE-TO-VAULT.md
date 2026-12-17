@@ -1,6 +1,6 @@
 # Upgrade to the Gussform Living Mega-Vault
 
-> **Unlock All 3 Complete Packs + Every Future Release ($12 Early Access):**
+> **Unlock All 4 Complete Packs + Every Future Release ($12 Early Access):**
 > **https://gussform.itch.io/ui-shader-mega-vault**
 >
 > Buy once and receive every new UI kit and 4-engine shader pack free via automatic itch.io delta updates. Price rises by +$3 every 2 new packs.
@@ -21,6 +21,7 @@ directly in Godot 4, Unity URP, Unreal Engine 5, or WebGL.
 - `01-cozy-survival-hud`
 - `02-ps1-dither-crt-shaders`
 - `03-dark-fantasy-inventory`
+- `04-stylized-water-caustics`
 
 ## Direct Links
 - **Get the Full Mega-Vault ($12 Early Access):** https://gussform.itch.io/ui-shader-mega-vault

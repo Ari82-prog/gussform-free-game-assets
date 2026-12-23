@@ -1,0 +1,43 @@
+{
+  "brand": "Gussform",
+  "pack": "05-tactical-minimal-hud-free-sample",
+  "baseScale": "1x",
+  "assets": {
+    "panel_telemetry_frame": {
+      "top": 20,
+      "right": 20,
+      "bottom": 20,
+      "left": 20
+    },
+    "button_amber_normal": {
+      "top": 14,
+      "right": 24,
+      "bottom": 16,
+      "left": 24
+    },
+    "button_amber_hover": {
+      "top": 14,
+      "right": 24,
+      "bottom": 16,
+      "left": 24
+    },
+    "button_amber_pressed": {
+      "top": 16,
+      "right": 24,
+      "bottom": 14,
+      "left": 24
+    },
+    "button_amber_disabled": {
+      "top": 14,
+      "right": 24,
+      "bottom": 16,
+      "left": 24
+    },
+    "bar_armor_frame": {
+      "top": 6,
+      "right": 12,
+      "bottom": 6,
+      "left": 12
+    }
+  }
+}

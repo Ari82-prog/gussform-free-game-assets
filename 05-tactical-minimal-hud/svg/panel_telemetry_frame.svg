@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <!-- Grounded tactical shadow -->
+  <path d="M13 6 H115 L124 15 V115 L115 124 H13 L4 115 V15 Z" fill="#0C0E10" fill-opacity="0.58"/>
+  <!-- Outer matte gunmetal chassis -->
+  <path d="M13 4 H115 L124 13 V113 L115 122 H13 L4 113 V13 Z" fill="#181B1E" fill-opacity="0.94" stroke="#0C0E10" stroke-width="2"/>
+  <!-- Inner steel hairline -->
+  <path d="M14 8 H114 L120 14 V112 L114 118 H14 L8 112 V14 Z" fill="#23282D" fill-opacity="0.55" stroke="#464E56" stroke-width="1.2"/>
+  <!-- Recessed dark telemetry well -->
+  <path d="M16 12 H112 L116 16 V110 L112 114 H16 L12 110 V16 Z" fill="#0C0E10" fill-opacity="0.65" stroke="#333E2E" stroke-width="1"/>
+  <!-- Precision L-bracket corner sights -->
+  <path d="M6 20 V11 L11 6 H20" stroke="#E59A28" stroke-width="2" stroke-linecap="square"/>
+  <path d="M122 20 V11 L117 6 H108" stroke="#E59A28" stroke-width="2" stroke-linecap="square"/>
+  <path d="M6 106 V115 L11 120 H20" stroke="#6C7680" stroke-width="1.8" stroke-linecap="square"/>
+  <path d="M122 106 V115 L117 120 H108" stroke="#6C7680" stroke-width="1.8" stroke-linecap="square"/>
+  <!-- Top olive hardware rail & micro calibration ticks -->
+  <rect x="28" y="4.5" width="72" height="3" fill="#4B5A43"/>
+  <path d="M36 6 H44 M60 6 H68 M84 6 H92" stroke="#E6EAE8" stroke-width="1" stroke-opacity="0.55"/>
+</svg>

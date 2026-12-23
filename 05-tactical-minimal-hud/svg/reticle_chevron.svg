@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- Dark halo for daylight readability -->
+  <path d="M22 37 L32 27 L42 37" stroke="#0C0E10" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter" stroke-opacity="0.8"/>
+  <path d="M32 42 V50 M12 32 H18 M46 32 H52" stroke="#0C0E10" stroke-width="4" stroke-linecap="square" stroke-opacity="0.75"/>
+  <!-- Main phosphor chevron -->
+  <path d="M22 37 L32 27 L42 37" stroke="#E59A28" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Stadia drop post & side ticks -->
+  <path d="M32 42 V50 M12 32 H18 M46 32 H52" stroke="#E6EAE8" stroke-width="1.6" stroke-linecap="square"/>
+  <!-- Center ballistic dot -->
+  <circle cx="32" cy="36" r="1.4" fill="#E6EAE8"/>
+</svg>

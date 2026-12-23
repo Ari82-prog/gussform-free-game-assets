@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" fill="none">
+  <!-- Grounded shadow -->
+  <path d="M9 4 H151 L157 10 V40 L151 46 H9 L3 40 V10 Z" fill="#0C0E10" fill-opacity="0.55"/>
+  <!-- Main tactical plate -->
+  <path d="M9 2 H151 L157 8 V38 L151 44 H9 L3 38 V8 Z" fill="#1E2226" stroke="#0C0E10" stroke-width="2"/>
+  <!-- Inner technical border -->
+  <path d="M10 5 H150 L154 9 V37 L150 41 H10 L6 37 V9 Z" stroke="#363C42" stroke-width="1.4"/>
+  <!-- Crisp top specular edge -->
+  <path d="M14 6.5 H146" stroke="#363C42" stroke-width="1.4" stroke-linecap="square" stroke-opacity="0.72"/>
+  <!-- Left & right tactical chevron brackets -->
+  <path d="M12 18 L16 23 L12 28" stroke="#464E56" stroke-width="2" stroke-opacity="0.4" stroke-linecap="square"/>
+  <path d="M148 18 L144 23 L148 28" stroke="#464E56" stroke-width="2" stroke-opacity="0.4" stroke-linecap="square"/>
+  <!-- Bottom center calibration notch -->
+  <rect x="68" y="40" width="24" height="2" fill="#363C42" fill-opacity="0.4"/>
+</svg>

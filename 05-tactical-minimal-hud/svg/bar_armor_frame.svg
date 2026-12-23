@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="24" viewBox="0 0 220 24" fill="none">
+  <path d="M6 3 H214 L218 7 V18 L214 22 H6 L2 18 V7 Z" fill="#0C0E10" fill-opacity="0.55"/>
+  <path d="M6 2 H214 L218 6 V17 L214 21 H6 L2 17 V6 Z" fill="#181B1E" stroke="#464E56" stroke-width="1.6"/>
+  <path d="M8 5.5 H212 L214 7.5 V15.5 L212 17.5 H8 L6 15.5 V7.5 Z" fill="#0C0E10" stroke="#333E2E" stroke-width="1"/>
+  <!-- Plate segment dividers -->
+  <path d="M58 6 V17 M110 6 V17 M162 6 V17" stroke="#6C7680" stroke-width="1" stroke-opacity="0.45"/>
+  <!-- End hardware lugs -->
+  <rect x="3.5" y="7.5" width="2" height="8" fill="#E59A28"/>
+  <rect x="214.5" y="7.5" width="2" height="8" fill="#65795B"/>
+</svg>
